@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.superpowers/
+.claude/
+
+# el panel es otro repositorio (privado): no se sube con el sitio
+backend/
