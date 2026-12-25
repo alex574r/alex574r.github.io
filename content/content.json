@@ -29,7 +29,7 @@
     },
     "hero": {
       "bg_text": "ALEJANDRO",
-      "about": "Me dedico al desarrollo fullstack desde el Estado de México y curso el 9.º semestre de Ingeniería en Software en la UAEM. He trabajado en APIs, bases de datos, interfaces web y apps móviles, como una billetera digital universitaria y un sistema de ventas en Kotlin. Fuera del código, me apasionan el arte, el diseño y la animación.",
+      "about": "Me dedico al desarrollo fullstack desde el Estado de México y curso el 9.º semestre de Ingeniería en Software en la UAEM. He trabajado en APIs, bases de datos, interfaces web y apps móviles, como una billetera digital universitaria y un sistema de ventas en Kotlin. Fuera del código, me apasionan el arte, el diseño y la animación. ",
       "badge_photo": "/img/index/perfil_a.jpg",
       "badge_name": "ALEJANDRO HERNANDEZ",
       "badge_title": "FULLSTACK DEVELOPER",
